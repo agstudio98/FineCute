@@ -1,0 +1,25 @@
+{
+  "NAVBAR": {
+    "CATALOG": "Catálogo",
+    "LOGIN": "Iniciar Sesión",
+    "LOGOUT": "Cerrar Sesión",
+    "HOME": "Inicio"
+  },
+  "HOME": {
+    "WHO_ARE_WE": "Quiénes Somos",
+    "SLOGAN": "Ropa elegante y formal para el éxito profesional.",
+    "PROMO": "Productos en Promoción",
+    "PAYS": "Formas de Pago y Descuentos"
+  },
+  "CATALOG": {
+    "TITLE": "Nuestros Productos",
+    "FILTER": "Filtrar por categoría...",
+    "ORDER_CONFIRM": "Confirmar Pedido y Pago",
+    "NOT_AVAILABLE": "Conexión no disponible, en mantenimiento"
+  },
+  "SUPPORT": {
+    "TITLE": "Soporte",
+    "HISTORY": "Historia de Reclamos",
+    "CHAT": "Chat de Soporte"
+  }
+}

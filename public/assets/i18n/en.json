@@ -1,0 +1,25 @@
+{
+  "NAVBAR": {
+    "CATALOG": "Catalog",
+    "LOGIN": "Login",
+    "LOGOUT": "Logout",
+    "HOME": "Home"
+  },
+  "HOME": {
+    "WHO_ARE_WE": "Who We Are",
+    "SLOGAN": "Elegant and formal clothing for professional success.",
+    "PROMO": "Promo Products",
+    "PAYS": "Payment Methods and Discounts"
+  },
+  "CATALOG": {
+    "TITLE": "Our Products",
+    "FILTER": "Filter by category...",
+    "ORDER_CONFIRM": "Confirm Order and Payment",
+    "NOT_AVAILABLE": "Connection not available, under maintenance"
+  },
+  "SUPPORT": {
+    "TITLE": "Support",
+    "HISTORY": "Claims History",
+    "CHAT": "Support Chat"
+  }
+}
